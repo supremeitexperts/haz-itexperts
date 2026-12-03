@@ -88,6 +88,8 @@ function spfText(s) {
       return { ok: false, text: "A record exists but never says what to do with other senders." };
     case "multiple":
       return { ok: false, text: `${s.count} SPF records found. More than one makes SPF fail for everyone.` };
+    case "invalid":
+      return { ok: false, text: `The record has a mistake (${s.problem}), so SPF fails for every email this domain sends, even real ones.` };
     default:
       return { ok: false, text: "No SPF record found, so there is no list of who may send for this domain." };
   }
