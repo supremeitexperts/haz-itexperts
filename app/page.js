@@ -392,6 +392,7 @@ export default function HomePage() {
               <Pill href="/locations/macungie-pa">Macungie IT support</Pill>
               <Pill href="/locations/emmaus-pa">Emmaus IT support</Pill>
               <Pill href="/reports/lehigh-valley-email-safety">Lehigh Valley Email Safety Report</Pill>
+              <Pill href="/tools/tax-security-plan">Tax office security plan check</Pill>
               <Pill href="/services/managed-it">Managed IT</Pill>
               <Pill href="/services/cybersecurity">Cybersecurity</Pill>
               <Pill href="/services/ai-workflows">New: AI Workflows</Pill>

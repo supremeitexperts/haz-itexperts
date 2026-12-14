@@ -124,6 +124,11 @@ export default function Page() {
           desc: "See in 10 seconds whether scammers can send email as your business.",
         },
         {
+          label: "Free tool: tax office security plan check",
+          href: "/tools/tax-security-plan",
+          desc: "12 questions for tax preparers who need a written security plan (WISP).",
+        },
+        {
           label: "Email Security Fix-in-a-Day",
           href: "/lp/email-security-fix",
           desc: "SPF, DKIM and DMARC set up properly. Fixed price, done remotely.",
