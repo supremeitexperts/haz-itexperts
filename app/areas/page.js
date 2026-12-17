@@ -29,9 +29,9 @@ export async function generateMetadata() {
   const baseUrl = String(BASE_URL || site?.url || "https://supremeitexperts.com").replace(/\/$/, "");
   const canonical = `${baseUrl}/areas`;
 
-  const title = "Areas We Serve: Allentown, Macungie & Emmaus, PA";
+  const title = "Areas We Serve: Allentown, Bethlehem, Easton & the Lehigh Valley, PA";
   const description =
-    "Areas we serve for business IT support and managed IT services across Allentown, Macungie & Emmaus, PA. Remote-first helpdesk, cybersecurity, clear SLAs and fast response.";
+    "Areas we serve for business IT support and managed IT services across Allentown, Bethlehem, Easton, Whitehall, Macungie & Emmaus, PA. Remote-first helpdesk, cybersecurity, clear SLAs and fast response.";
 
   return {
     metadataBase: new URL(baseUrl),
@@ -59,12 +59,15 @@ export async function generateMetadata() {
 const REGIONS = [
   {
     key: "lehigh",
-    name: "Allentown, Macungie & Emmaus, PA",
+    name: "Lehigh Valley, PA",
     color: "#34d399",
     cities: [
       { name: "Allentown, PA", slug: "allentown-pa", tier: "A", sla: "Next-day answer", pin: [60, 34] },
       { name: "Macungie, PA", slug: "macungie-pa", tier: "A", sla: "Next-day answer", pin: [62, 36] },
       { name: "Emmaus, PA", slug: "emmaus-pa", tier: "A", sla: "Next-day answer", pin: [61, 35] },
+      { name: "Bethlehem, PA", slug: "bethlehem-pa", tier: "A", sla: "Next-day answer", pin: [63, 33] },
+      { name: "Easton, PA", slug: "easton-pa", tier: "A", sla: "Next-day answer", pin: [67, 33] },
+      { name: "Whitehall, PA", slug: "whitehall-pa", tier: "A", sla: "Next-day answer", pin: [60, 32] },
     ],
   },
 ];
@@ -135,8 +138,8 @@ const SERVICE_HUB = [
 
 const FAQS = [
   {
-    q: "Do you provide IT support across Allentown, Macungie, and Emmaus?",
-    a: "Yes — we support SMBs across Allentown, Macungie, and Emmaus with remote-first help desk support and onsite visits when needed.",
+    q: "Do you provide IT support across the Lehigh Valley?",
+    a: "Yes — we support SMBs across Allentown, Bethlehem, Easton, Whitehall, Macungie, and Emmaus with remote-first help desk support and onsite visits when needed.",
   },
   {
     q: "Should this Areas page rank, or the city Location page?",
@@ -312,6 +315,9 @@ export default async function AreasPage({ searchParams }) {
     { name: "Allentown, PA", slug: "allentown-pa" },
     { name: "Macungie, PA", slug: "macungie-pa" },
     { name: "Emmaus, PA", slug: "emmaus-pa" },
+    { name: "Bethlehem, PA", slug: "bethlehem-pa" },
+    { name: "Easton, PA", slug: "easton-pa" },
+    { name: "Whitehall, PA", slug: "whitehall-pa" },
     { name: "Broomall, PA", slug: "broomall-pa" },
     { name: "Havertown, PA", slug: "havertown-pa" },
     { name: "Springfield, PA", slug: "springfield-pa" },
@@ -396,8 +402,8 @@ export default async function AreasPage({ searchParams }) {
 
       <PageHero
         eyebrow="Areas we serve"
-        title="Remote-first IT support in Allentown, Macungie & Emmaus"
-        sub="We support SMBs across Allentown, Macungie, and Emmaus with fast remote response, clear SLAs, and consistent service."
+        title="Remote-first IT support across the Lehigh Valley"
+        sub="We support SMBs across Allentown, Bethlehem, Easton, Whitehall, Macungie, and Emmaus with fast remote response, clear SLAs, and consistent service."
       />
 
       <section className="max-w-6xl mx-auto px-4 pb-24">
@@ -418,6 +424,18 @@ export default async function AreasPage({ searchParams }) {
             {", "}
             <Link href="/locations/emmaus-pa" className="underline decoration-dotted underline-offset-2 hover:text-cyan-300">
               Emmaus
+            </Link>
+            {", "}
+            <Link href="/locations/bethlehem-pa" className="underline decoration-dotted underline-offset-2 hover:text-cyan-300">
+              Bethlehem
+            </Link>
+            {", "}
+            <Link href="/locations/easton-pa" className="underline decoration-dotted underline-offset-2 hover:text-cyan-300">
+              Easton
+            </Link>
+            {", "}
+            <Link href="/locations/whitehall-pa" className="underline decoration-dotted underline-offset-2 hover:text-cyan-300">
+              Whitehall
             </Link>
             .
           </p>
