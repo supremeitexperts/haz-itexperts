@@ -628,7 +628,7 @@ export default function HomePage() {
           {[
             {
               t: "AI Front Desk",
-              d: "Missed calls get an instant text back. After-hours calls are answered and booked. Emergencies go straight to a person.",
+              d: "Missed calls get an instant text back, once your number is registered for business texting. After-hours calls are answered and booked. Emergencies go straight to a person.",
             },
             {
               t: "Follow-ups & Reviews",
