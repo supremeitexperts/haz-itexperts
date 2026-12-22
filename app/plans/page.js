@@ -138,7 +138,7 @@ export default function PlansHubPage() {
             <Sparkles className="h-5 w-5 text-cyan-300" aria-hidden="true" />
             <div className="mt-3 font-semibold text-slate-100">AI front desk and automation</div>
             <p className="mt-2 text-sm text-slate-300">
-              Missed-call text-back, after-hours answering, booking and follow-ups, set up safely for your business.
+              Missed-call text-back (once your number is registered with the phone carriers for business texting), after-hours answering, booking and follow-ups, set up safely for your business.
             </p>
             <span className="mt-3 inline-flex items-center gap-1 text-sm text-cyan-300 group-hover:underline">
               How it works <ArrowRight className="h-4 w-4" />

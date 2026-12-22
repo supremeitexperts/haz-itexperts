@@ -139,11 +139,11 @@ const SERVICE_HUB = [
 const FAQS = [
   {
     q: "Do you provide IT support across the Lehigh Valley?",
-    a: "Yes — we support SMBs across Allentown, Bethlehem, Easton, Whitehall, Macungie, and Emmaus with remote-first help desk support and onsite visits when needed.",
+    a: "Yes. We offer IT support to small businesses in Allentown, Bethlehem, Easton, Whitehall, Macungie, and Emmaus: remote-first help desk support, with onsite visits when needed.",
   },
   {
-    q: "Should this Areas page rank, or the city Location page?",
-    a: "The city Location pages are built to rank for city-specific searches. This Areas page is a hub that strengthens crawl paths and helps users reach the correct city page fast.",
+    q: "Which page should I read for my town?",
+    a: "Each town has its own page with local details. This page lists them all so you can jump to yours.",
   },
   {
     q: "Do you offer managed IT services and cybersecurity together?",
@@ -403,7 +403,7 @@ export default async function AreasPage({ searchParams }) {
       <PageHero
         eyebrow="Areas we serve"
         title="Remote-first IT support across the Lehigh Valley"
-        sub="We support SMBs across Allentown, Bethlehem, Easton, Whitehall, Macungie, and Emmaus with fast remote response, clear SLAs, and consistent service."
+        sub="We offer IT support to small businesses in Allentown, Bethlehem, Easton, Whitehall, Macungie, and Emmaus: fast remote response, clear SLAs, and consistent service."
       />
 
       <section className="max-w-6xl mx-auto px-4 pb-24">
