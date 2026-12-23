@@ -31,7 +31,7 @@ export async function generateMetadata() {
 
   const title = "Areas We Serve: Allentown, Bethlehem, Easton & the Lehigh Valley, PA";
   const description =
-    "Areas we serve for business IT support and managed IT services across Allentown, Bethlehem, Easton, Whitehall, Macungie & Emmaus, PA. Remote-first helpdesk, cybersecurity, clear SLAs and fast response.";
+    "Areas we serve for business IT support and managed IT services across Allentown, Bethlehem, Easton, Whitehall, Macungie & Emmaus, PA. Remote-first helpdesk, cybersecurity, and an answer by the next business day.";
 
   return {
     metadataBase: new URL(baseUrl),
@@ -74,7 +74,7 @@ const REGIONS = [
 
 const TIER = {
   A: { label: "Tier A", note: "Fastest remote response", bg: "bg-emerald-500/15", ring: "ring-emerald-400/30" },
-  B: { label: "Tier B", note: "Fast remote response", bg: "bg-cyan-500/15", ring: "ring-cyan-400/30" },
+  B: { label: "Tier B", note: "Remote help first", bg: "bg-cyan-500/15", ring: "ring-cyan-400/30" },
   C: { label: "Tier C", note: "Standard remote response", bg: "bg-fuchsia-500/15", ring: "ring-fuchsia-400/30" },
 };
 
@@ -403,7 +403,7 @@ export default async function AreasPage({ searchParams }) {
       <PageHero
         eyebrow="Areas we serve"
         title="Remote-first IT support across the Lehigh Valley"
-        sub="We offer IT support to small businesses in Allentown, Bethlehem, Easton, Whitehall, Macungie, and Emmaus: fast remote response, clear SLAs, and consistent service."
+        sub="We offer IT support to small businesses in Allentown, Bethlehem, Easton, Whitehall, Macungie, and Emmaus: remote help, an answer by the next business day, and the same service in every town."
       />
 
       <section className="max-w-6xl mx-auto px-4 pb-24">
@@ -450,7 +450,7 @@ export default async function AreasPage({ searchParams }) {
                 {
                   title: "Allentown, PA",
                   href: "/locations/allentown-pa",
-                  text: "Managed IT services + help desk support for teams that need fast response, proactive monitoring, and practical security hardening.",
+                  text: "Managed IT services + help desk support for teams that need dependable help, proactive monitoring, and practical security hardening.",
                 },
                 {
                   title: "Macungie, PA",
@@ -548,7 +548,7 @@ export default async function AreasPage({ searchParams }) {
                   <h2 className="text-xl font-semibold">{region.name}</h2>
                 </div>
                 <Pill>
-                  <ShieldCheck className="h-4 w-4 text-cyan-300" /> SLA-backed
+                  <ShieldCheck className="h-4 w-4 text-cyan-300" /> Next-business-day answer
                 </Pill>
               </div>
 

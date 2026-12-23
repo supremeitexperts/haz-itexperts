@@ -14,7 +14,7 @@ export default function AboutTabs() {
         {[
           ["mission", "Our mission"],
           ["values", "Values we live by"],
-          ["slas", "SLAs & tooling"],
+          ["slas", "Response & tooling"],
         ].map(([id, label]) => (
           <button
             key={id}

@@ -7,7 +7,7 @@ import { ArrowRight, ChevronRight } from "lucide-react";
 
 const META = {
   managed: {
-    outcomes: ["Fewer recurring tickets", "Predictable patching & uptime", "Clear SLAs + leadership visibility"],
+    outcomes: ["Fewer recurring tickets", "Predictable patching & uptime", "Clear reporting for leadership"],
     bestFor: ["Teams that want proactive IT (not reactive)", "SMBs that need consistency + reporting"],
     timeline: "Stabilize in 2–4 weeks",
   },

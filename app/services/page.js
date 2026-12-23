@@ -91,7 +91,7 @@ export default async function ServicesPage() {
     {
       name: "Allentown, PA",
       slug: "allentown-pa",
-      desc: "Managed IT services + help desk + cybersecurity for SMB teams. Fast remote response and clear deliverables.",
+      desc: "Managed IT services + help desk + cybersecurity for SMB teams. Remote help first, and clear deliverables.",
     },
     {
       name: "Macungie, PA",
@@ -111,7 +111,7 @@ export default async function ServicesPage() {
       icon: ShieldCheck,
       title: "Managed IT Services",
       tier: { label: "Core", tone: "cyan" },
-      desc: "Helpdesk, patching, monitoring, and reporting — with clear SLAs and predictable processes.",
+      desc: "Helpdesk, patching, monitoring, and reporting, with every request answered by the next business day.",
       bullets: ["Helpdesk workflows", "Proactive maintenance", "Leadership KPIs"],
       deep: [
         ["Helpdesk", "Omni-channel support (email/chat/portal) with triage SOPs and CSAT."],

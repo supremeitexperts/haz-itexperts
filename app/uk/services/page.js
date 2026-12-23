@@ -119,7 +119,7 @@ export default function UKServicesPage() {
     "Clear scope and deliverables",
     "Security-first best practices",
     "Proactive monitoring and updates",
-    "Friendly support with fast response",
+    "Friendly support, answered by the next business day",
   ];
 
   return (

@@ -38,7 +38,7 @@ export async function generateMetadata() {
   const fullTitle = `${titleBase} | Managed IT & Cybersecurity`;
 
   const description =
-    "Meet the leadership and delivery team behind Supreme IT Experts. Senior-led managed IT, helpdesk support, and cybersecurity for SMBs across Allentown, Macungie & Emmaus — clear processes, fast response, and accountability.";
+    "Meet the leadership and delivery team behind Supreme IT Experts. Senior-led managed IT, helpdesk support, and cybersecurity for SMBs across Allentown, Macungie & Emmaus — clear processes, answers by the next business day, and accountability.";
 
   const ogImage = "/og-image.png?v=7";
 
@@ -418,7 +418,7 @@ export default function AboutPage() {
                 {
                   img: "/about/ill-helpdesk.svg",
                   title: "Helpdesk support",
-                  sub: "Fast response + clean escalation.",
+                  sub: "Answered by the next business day.",
                   href: "/services",
                 },
                 {
@@ -550,7 +550,7 @@ export default function AboutPage() {
               <Card className="p-5">
                 <IconRow
                   icon={Timer}
-                  title="Fast response + clear ownership"
+                  title="Clear answers + clear ownership"
                   desc='If it’s broken, we own it end-to-end. No finger-pointing. No “IT black box.”'
                 />
               </Card>

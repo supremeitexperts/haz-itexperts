@@ -84,7 +84,7 @@ const UK_FAQS = [
   },
   {
     q: "What response times do you provide?",
-    a: "Response times depend on the chosen plan and ticket priority. We keep it simple: clear ownership, predictable communication, and service expectations aligned to business impact.",
+    a: "Every request is answered by the next business day. Our working hours are US Eastern time, so we agree session times with you in advance.",
   },
   {
     q: "Do you provide on-site support in the UK?",
@@ -96,7 +96,7 @@ const UK_FAQS = [
   },
   {
     q: "What’s the best way to contact you for UK enquiries?",
-    a: "Use the UK Contact page for a fast response. Share your team size, current tools (Microsoft 365 / Google Workspace), and the top issues you want fixed first.",
+    a: "Use the UK Contact page. Share your team size, current tools (Microsoft 365 / Google Workspace), and the top issues you want fixed first.",
   },
 ];
 

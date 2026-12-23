@@ -50,7 +50,7 @@ export default function MemberProfile({
             </span>
             <span className="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-black/50 ring-1 ring-white/20 text-[11px]">
               <Activity className="h-4 w-4 text-cyan-300" />
-              SLA-driven
+              Clear ownership
             </span>
           </div>
         </div>
