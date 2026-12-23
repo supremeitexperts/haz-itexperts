@@ -68,8 +68,8 @@ export default function Page() {
       a: "Yes. We can share tools, SOPs, escalations, and reporting with your internal IT team. You keep control; we strengthen coverage and visibility where you need it most.",
     },
     {
-      q: "What are your SLA targets?",
-      a: "We set SLA targets based on business hours and risk. Critical issues get rapid response targets, while standard requests follow agreed same-day/next-day handling—with monthly SLA reporting and continuous improvement.",
+      q: "How quickly do you answer?",
+      a: "Every request is answered by the next business day, and problems that stop your business go first. Same-day emergencies are possible by arrangement, and we tell you the cost before we start. Anything beyond that is written into your agreement.",
     },
     {
       q: "How do you handle onboarding and offboarding?",
@@ -81,7 +81,7 @@ export default function Page() {
     },
     {
       q: "How fast can you stabilize a messy environment?",
-      a: "Many SMBs see noticeable improvement within the first 30 days once monitoring, patching, baselines, and ticket ownership are in place. Exact timelines depend on device count, tooling, and current risk level.",
+      a: "We plan the first 30 days around monitoring, patching and security basics. Exact timelines depend on device count, tooling, and current risk level, and you get them in writing before we start.",
     },
   ];
 
@@ -115,7 +115,7 @@ export default function Page() {
       ],
       cta1: { label: "View all areas", href: "/areas" },
       cta2: {
-        label: "Get a Free IT Assessment",
+        label: "Free IT + AI Checkup",
         href: "/get-quote?source=managed-it-areas",
       },
     },
@@ -124,14 +124,14 @@ export default function Page() {
       { kpi: "Next day", label: "Answer by the next business day" },
       { kpi: "Stable", label: "Patch & baseline cadence" },
       { kpi: "Clear", label: "KPIs for leadership" },
-      { kpi: "30 days", label: "Typical stabilization sprint" },
+      { kpi: "30 days", label: "Planned stabilization sprint" },
     ],
 
     sections: [
       {
         heading: "Helpdesk that actually closes tickets",
         body:
-          "Requests come in through email, chat, or portal—our triage process assigns the right priority fast and keeps clear ownership on every ticket. You get monthly SLA/KPI reporting, so leadership sees what’s working, what’s trending, and what needs attention. Less ping-pong, faster resolution, and clearer accountability.",
+          "Requests come in through email, chat, or portal—our triage process assigns the right priority fast and keeps clear ownership on every ticket. You get monthly reporting, so leadership sees what’s working, what’s trending, and what needs attention. Less ping-pong, faster resolution, and clearer accountability.",
         image: "/images/illus/helpdesk.svg",
         imageSide: "right",
       },
@@ -152,7 +152,7 @@ export default function Page() {
     ],
 
     problems: [
-      "Tickets bounce around with no clear ownership or SLA",
+      "Tickets bounce around with no clear ownership",
       "Endpoints drift — missed patches, outdated apps, inconsistent configs",
       "On/Offboarding takes too long and access mistakes happen",
       "Leadership has no simple KPIs or risk visibility",
@@ -161,7 +161,7 @@ export default function Page() {
     ],
 
     outcomes: [
-      "Consistent SLAs with clear ticket ownership and escalation",
+      "An answer by the next business day, with clear ticket ownership",
       "Predictable patching & hardened device baselines",
       "Checklist-driven hires/leavers with fewer access errors",
       "Executive-ready reporting (tickets, assets, patch, risk)",
@@ -183,7 +183,7 @@ export default function Page() {
     steps: [
       {
         title: "Assess",
-        desc: "Users, devices, identity, and risks. We align support hours and SLA expectations.",
+        desc: "Users, devices, identity, and risks. We align support hours and response expectations.",
         outputs: ["Access & tooling plan", "Initial risk register", "Ticket categories & priorities"],
       },
       {
@@ -204,7 +204,7 @@ export default function Page() {
     ],
 
     deliverables: [
-      "Ticketing + SLA dashboard (monthly)",
+      "Monthly ticket report",
       "Asset inventory + ownership map",
       "Patch + baseline status reporting",
       "Backup verification + restore test notes",
@@ -243,7 +243,7 @@ export default function Page() {
     name: "Managed IT Services",
     serviceType: "Managed IT Services",
     description:
-      "Helpdesk with SLAs, proactive monitoring, patch management, endpoint baselines, onboarding/offboarding, and leadership reporting for small and mid-sized businesses.",
+      "Helpdesk, proactive monitoring, patch management, endpoint baselines, onboarding/offboarding, and leadership reporting for small and mid-sized businesses.",
     url: canonical,
     provider: { "@id": BUSINESS_ID },
     areaServed: ["Allentown, PA", "Macungie, PA", "Emmaus, PA"],
@@ -262,7 +262,7 @@ export default function Page() {
     url: canonical,
     name: `Managed IT Services in Allentown, PA | ${brand}`,
     description:
-      "Managed IT for SMBs: helpdesk with SLAs, patching, monitoring, endpoint baselines, and leadership reporting.",
+      "Managed IT for SMBs: helpdesk, patching, monitoring, endpoint baselines, and leadership reporting.",
     isPartOf: { "@type": "WebSite", "@id": `${baseUrl}/#website` },
     publisher: { "@id": BUSINESS_ID },
     breadcrumb: { "@id": `${canonical}#breadcrumb` },

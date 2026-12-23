@@ -228,7 +228,7 @@ export default function HomePage() {
     {
       Icon: Shield,
       t: "Managed IT",
-      d: "Helpdesk, patching, monitoring and reporting with clear SLAs.",
+      d: "Helpdesk, patching, monitoring and reporting, with every request answered by the next business day.",
       bullets: ["Helpdesk workflows", "Proactive maintenance", "Monthly KPIs"],
       href: "/services/managed-it",
     },
@@ -283,7 +283,7 @@ export default function HomePage() {
   const FAQS = [
     {
       q: "Do you provide business IT support in Allentown, Macungie and Emmaus, PA?",
-      a: "Yes. We provide business IT support across Allentown, Macungie and Emmaus with proactive monitoring, patching, clear SLAs, and onsite support when needed.",
+      a: "Yes. We provide business IT support across Allentown, Macungie and Emmaus with proactive monitoring, patching, an answer to every request by the next business day, and onsite support when needed.",
     },
     {
       q: "Do you offer managed IT services in Allentown?",
@@ -400,10 +400,10 @@ export default function HomePage() {
 
             <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3">
               <Link
-                href={site?.assessmentHref || "/lp/allentown#claim"}
+                href={site?.assessmentHref || "/lp/it-ai-checkup#book"}
                 className="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 transition text-center"
               >
-                {site?.cta || "Get a Free IT Assessment"}
+                {site?.cta || "Free IT + AI Checkup"}
               </Link>
 
               <Link
@@ -476,7 +476,7 @@ export default function HomePage() {
           >
             cybersecurity
           </Link>
-          , backed by documented playbooks, clear SLAs, and reporting leadership actually reads.
+          , backed by documented playbooks, an answer by the next business day, and reporting leadership actually reads.
         </p>
 
         <div className="grid md:grid-cols-2 gap-8 items-center mt-7">
@@ -516,10 +516,10 @@ export default function HomePage() {
             More about us <ArrowRight className="h-4 w-4" />
           </Link>
           <Link
-            href={site?.assessmentHref || "/lp/allentown#claim"}
+            href={site?.assessmentHref || "/lp/it-ai-checkup#book"}
             className="inline-flex items-center gap-2 text-sm rounded-lg px-3 py-2 border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 transition"
           >
-            {site?.cta || "Free IT Assessment"} <ArrowRight className="h-4 w-4" />
+            {site?.cta || "Free IT + AI Checkup"} <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
       </Section>
@@ -553,10 +553,10 @@ export default function HomePage() {
             Pricing &amp; Quote <ArrowRight className="h-4 w-4" />
           </Link>
           <Link
-            href={site?.assessmentHref || "/lp/allentown#claim"}
+            href={site?.assessmentHref || "/lp/it-ai-checkup#book"}
             className="inline-flex items-center gap-2 text-sm rounded-lg px-3 py-2 border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 transition"
           >
-            {site?.cta || "Get a Free IT Assessment"} <ArrowRight className="h-4 w-4" />
+            {site?.cta || "Free IT + AI Checkup"} <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
       </Section>
@@ -724,7 +724,7 @@ export default function HomePage() {
             {[
               { icon: Cpu, title: "Assess", text: "Discovery of users, devices, identity and risks in your IT environment." },
               { icon: Lock, title: "Stabilize", text: "Patch baseline, email protection, endpoint coverage and backup/DR planning." },
-              { icon: LineChart, title: "Optimize", text: "Help desk workflows, SLAs, reporting and roadmap alignment with leadership." },
+              { icon: LineChart, title: "Optimize", text: "Help desk workflows, reporting and roadmap alignment with leadership." },
               { icon: Server, title: "Grow", text: "Projects, new hires, office moves, and cloud modernization with clear ownership." },
             ].map(({ icon: Icon, title, text }) => (
               <li key={title} className="ms-2">
@@ -894,7 +894,7 @@ export default function HomePage() {
             </div>
 
             <h2 className="mt-3 text-2xl md:text-4xl font-extrabold leading-tight text-slate-100">
-              Get a clear plan for your IT, fast response, real SLAs, predictable costs.
+              Get a clear plan for your IT, an answer by the next business day, and predictable costs.
             </h2>
 
             <p className="mt-3 text-slate-300 max-w-3xl">
@@ -903,10 +903,10 @@ export default function HomePage() {
 
             <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3">
               <Link
-                href={site?.assessmentHref || "/lp/allentown#claim"}
+                href={site?.assessmentHref || "/lp/it-ai-checkup#book"}
                 className="inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 transition"
               >
-                {site?.cta || "Get a Free IT Assessment"} <ArrowRight className="h-4 w-4" />
+                {site?.cta || "Free IT + AI Checkup"} <ArrowRight className="h-4 w-4" />
               </Link>
 
               {!hidePhone ? (

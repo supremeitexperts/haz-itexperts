@@ -62,7 +62,7 @@ const FAQS = [
   },
   {
     q: "How do you handle response times and urgent issues?",
-    a: "We triage every ticket, prioritize business-impact issues first, and follow clear SLAs. Critical problems get fast response targets with continuous updates until resolved.",
+    a: "Every request is answered by the next business day, and problems that stop your business go first. Same-day emergencies are possible by arrangement, and we tell you the cost before we start.",
   },
   {
     q: "We got a suspicious email / staff clicked something. What should we do first?",

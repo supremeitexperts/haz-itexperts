@@ -21,7 +21,7 @@ export async function generateMetadata() {
   const fullTitle = `AI Automation for Small Business | AI Front Desk, Follow-ups & Secure AI Rollout | ${brand}`;
 
   const description =
-    "Practical AI for local businesses, set up safely by an IT and security team: missed-call text-back, after-hours AI answering, lead and estimate follow-up, review requests, paperwork automation, and secure Copilot/Gemini/ChatGPT rollout. Free 30-minute IT + AI Checkup.";
+    "Practical AI for local businesses, set up safely by an IT and security team: after-hours and missed-call answering, lead and estimate follow-up, review requests, paperwork automation, and secure Copilot/Gemini/ChatGPT rollout. Free 30-minute IT + AI Checkup.";
 
   return {
     metadataBase: new URL(baseUrl),
@@ -131,7 +131,7 @@ export default function Page() {
       {
         heading: "An AI front desk that never lets a call go cold",
         body:
-          "In a 2025 CallRail survey of 1,000 US consumers, 78% said they had abandoned a business after an unanswered call and 82% said they would call a competitor instead; only 42% leave a voicemail. We set up missed-call text-back and after-hours AI answering on your own number: the caller is greeted, the job details are captured, an appointment is offered, and emergencies are passed straight to a person. The assistant always says it is an AI assistant, and every call is logged so you can see exactly what it handled.",
+          "In a 2025 CallRail survey of 1,000 US consumers, 78% said they had abandoned a business after an unanswered call and 82% said they would call a competitor instead; only 42% leave a voicemail. We set up AI answering for after-hours and missed calls on your own number: the caller is greeted, the job details are captured, an appointment is offered, and emergencies are passed straight to a person. The assistant always says it is an AI assistant, and every call is logged so you can see exactly what it handled.",
         image: "/images/illus/helpdesk.svg",
         imageSide: "right",
       },
@@ -161,7 +161,7 @@ export default function Page() {
     ],
 
     outcomes: [
-      "Missed and after-hours calls are answered or texted back within seconds",
+      "Missed and after-hours calls are answered instead of going to voicemail",
       "Every lead and estimate gets a consistent, friendly follow-up",
       "A steady stream of new Google reviews, requested the compliant way",
       "Hours of retyping and document chasing handed to automation",
@@ -170,7 +170,7 @@ export default function Page() {
     ],
 
     features: [
-      { icon: "Sparkles", title: "AI Front Desk", desc: "Missed-call text-back, after-hours answering and booking on your own number." },
+      { icon: "Sparkles", title: "AI Front Desk", desc: "After-hours and missed calls answered, with booking, on your own number. Text-back can follow once your number is registered for business texting." },
       { icon: "Users", title: "Lead & Estimate Follow-up", desc: "Fast first replies and polite follow-ups until it is a yes or a no." },
       { icon: "BarChart3", title: "Review Autopilot", desc: "Every customer asked, replies drafted for approval, unhappy customers reach you first." },
       { icon: "BookOpen", title: "Inbox & Paperwork", desc: "Forms, invoices and documents read, sorted and entered without retyping." },
@@ -248,7 +248,7 @@ export default function Page() {
     name: "AI Workflows & Automation",
     serviceType: "AI automation for small business",
     description:
-      "Practical AI automation for small and mid-sized businesses: AI front desk and missed-call text-back, lead and estimate follow-up, review requests, document automation, and secure AI rollout with policy and training.",
+      "Practical AI automation for small and mid-sized businesses: AI front desk for missed and after-hours calls, lead and estimate follow-up, review requests, document automation, and secure AI rollout with policy and training.",
     url: canonical,
     provider: { "@id": BUSINESS_ID },
     areaServed: AREAS_SERVED,

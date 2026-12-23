@@ -1,32 +1,35 @@
 // app/lp/allentown/page.jsx
-import Image from "next/image";
+// Local landing page for Allentown and the Lehigh Valley. One offer: the free 30-minute IT + AI Checkup.
+// The Allentown numbers come from our own published report (/reports/lehigh-valley-email-safety).
+// Plan prices come from lib/plans.js. No client in the Lehigh Valley is claimed here.
 import Link from "next/link";
+import { ArrowRight, CalendarClock, CheckCircle2, MailWarning, Phone, PhoneMissed, ShieldCheck } from "lucide-react";
 import { site } from "@/lib/siteConfig";
-import { ArrowRight, CheckCircle2, Phone, Mail, BadgeCheck } from "lucide-react";
-import TrackedPhoneLink from "@/components/TrackedPhoneLink";
-import TrackedEmailLink from "@/components/TrackedEmailLink";
-import TrackedWhatsAppLink from "@/components/TrackedWhatsAppLink";
-import LeadFormSimple from "@/components/LeadFormSimple";
-import { FaWhatsapp } from "react-icons/fa";
 import { BASE_URL } from "@/lib/seoIds";
+import { SOHO } from "@/lib/plans";
+import LeadFormSimple from "@/components/LeadFormSimple";
+import TrackedPhoneLink from "@/components/TrackedPhoneLink";
+import GoogleReviews from "@/components/GoogleReviews";
 
-// ✅ SEO (server-side) — fixes canonical for this LP
+// Allentown row of the November 2026 report: domains counted, domains that can be impersonated
+const ALLENTOWN_DOMAINS = 270;
+const ALLENTOWN_IMPERSONABLE = 207;
+
 export async function generateMetadata() {
   const brand = site?.name || "Supreme IT Experts";
   const canonical = `${BASE_URL}/lp/allentown`;
-  const title = "Allentown IT Launch Offer — Free IT Assessment for First 20 SMBs";
+  // Keep brand out (layout template already adds it)
+  const title = "IT Support for Small Businesses in Allentown, PA: Free 30-Minute Checkup";
   const description =
-    "Allentown, Macungie, Emmaus: First 20 customers get a free IT assessment — uptime, security, Microsoft 365, backups — quick wins and a clear 90-day plan.";
-
+    "IT, email security and call answering for Allentown and Lehigh Valley small businesses. Start with a free 30-minute Checkup by video or phone and get a one-page report with fixed prices.";
   const ogImage = `${BASE_URL}/og-image.png?v=7`;
 
   return {
     metadataBase: new URL(BASE_URL),
     title,
     description,
-    alternates: { canonical }, // ✅ THIS is the key
+    alternates: { canonical },
     robots: { index: true, follow: true },
-
     openGraph: {
       title,
       description,
@@ -36,264 +39,197 @@ export async function generateMetadata() {
       locale: "en_US",
       images: [{ url: ogImage, width: 1200, height: 630, alt: brand }],
     },
-
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-      images: [ogImage],
-    },
+    twitter: { card: "summary_large_image", title, description, images: [ogImage] },
   };
 }
 
-function digitsOnly(p) {
-  return String(p || "").replace(/[^\d]/g, "");
-}
+const GET = [
+  "The three places your business loses time or calls",
+  "Your three biggest security gaps, including whether scammers can email as you",
+  "What we would fix first, with a fixed price in writing",
+];
+
+const HELP = [
+  {
+    Icon: MailWarning,
+    t: "Stop fake email in your name",
+    d: "We set up the three email records (SPF, DKIM and DMARC) that tell other mail servers which email is really yours.",
+    price: "$300, one time",
+    href: "/lp/email-security-fix?source=lp-allentown",
+    cta: "What is included",
+  },
+  {
+    Icon: ShieldCheck,
+    t: "Keep every computer looked after",
+    d: "Updates, antivirus, threat detection and web filtering on each PC or Mac, for offices with up to 9 people.",
+    price: `From $${SOHO.tiers[0].price} per computer, per month`,
+    href: "/plans/soho",
+    cta: "See the plan",
+  },
+  {
+    Icon: PhoneMissed,
+    t: "Answer the calls you miss",
+    d: "An AI assistant picks up when you cannot, says it is an assistant, takes the details and passes them to you.",
+    price: "Fixed price after the Checkup",
+    href: "/services/ai-workflows",
+    cta: "How it works",
+  },
+];
+
+const FAQS = [
+  {
+    q: "Do you already have clients in Allentown?",
+    a: "We are new to the Lehigh Valley and building our client base here. That is why the Checkup is free, and why our prices are on this website before you talk to us.",
+  },
+  {
+    q: "Where are you based, and do you come onsite?",
+    a: "We are based in Havertown, Pennsylvania, about an hour from Allentown. Most problems are fixed remotely, which is also the fastest way. When a job needs hands on site, we plan the visit ahead and tell you the cost first.",
+  },
+  {
+    q: "We already have an IT person. Is this still useful?",
+    a: "Yes. Use the report as a second opinion and keep your IT person. If your setup is solid, the report says so.",
+  },
+  {
+    q: "Do you need our passwords?",
+    a: "No. The Checkup is a conversation, plus a look at records anyone can read publicly.",
+  },
+];
+
+const btnMain =
+  "inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold text-slate-950 bg-cyan-300 hover:bg-cyan-200 transition";
+const btnSoft =
+  "inline-flex items-center gap-2 rounded-lg px-4 py-2.5 text-sm border border-white/10 bg-white/5 hover:border-cyan-300/30 hover:bg-white/10 transition";
 
 export default function AllentownLP() {
   const source = "lp-allentown";
-  const email = site?.email ?? "support@supremeitexperts.com";
   const phone = site?.phone || "+1 610-500-9209";
+  const phoneShown = String(phone).replace(/^\+1\s?/, "");
+  const share = Math.round((ALLENTOWN_IMPERSONABLE / ALLENTOWN_DOMAINS) * 100);
 
-  const waRaw = site?.whatsapp || phone;
-  const waDigits = digitsOnly(waRaw);
-
-  const WA_MSG =
-    "Hi! I’d like to claim the Free IT Assessment (Allentown).\n\n" +
-    "Company: __\n" +
-    "Users: __\n" +
-    "Biggest issue right now: __\n" +
-    "Best time to reach: __";
-
-  const waHref = waDigits
-    ? `https://wa.me/${waDigits}?text=${encodeURIComponent(WA_MSG)}`
-    : "";
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  };
 
   return (
-    <main className="min-h-screen bg-[#0b1220] text-slate-100">
-      {/* HERO */}
-      <section className="relative overflow-hidden">
-        <div className="pointer-events-none absolute inset-0 -z-10">
-          <div className="absolute -top-24 -left-24 size-72 rounded-full bg-cyan-500/25 blur-3xl" />
-          <div className="absolute -bottom-24 -right-24 size-80 rounded-full bg-fuchsia-500/20 blur-3xl" />
-        </div>
+    <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-        <div className="max-w-6xl mx-auto px-4 py-14 md:py-20 grid lg:grid-cols-[1.1fr_0.9fr] gap-10 items-center">
+      {/* OFFER + FORM */}
+      <section className="max-w-6xl mx-auto px-4 pt-12 md:pt-16 pb-12">
+        <div className="grid lg:grid-cols-[1.05fr_0.95fr] gap-8 items-start">
           <div>
-            <div className="text-xs uppercase tracking-[0.2em] text-cyan-300/80">
-              Allentown • Macungie • Emmaus
-            </div>
-
-            <h1 className="mt-3 text-4xl md:text-6xl font-extrabold leading-[1.06] bg-gradient-to-r from-cyan-300 via-white to-fuchsia-400 bg-clip-text text-transparent">
-              First 20 Customers Get a Free IT Assessment
+            <h1 className="text-3xl md:text-5xl font-extrabold leading-[1.08]">
+              IT support for small businesses in Allentown and the Lehigh Valley
             </h1>
-
-            <p className="mt-4 text-base md:text-lg text-slate-200 max-w-[62ch]">
-              A fast snapshot of your IT: endpoints, Microsoft 365, identity & MFA, email security, and backup readiness.
-              You get quick wins + a simple 90-day plan.
+            <p className="mt-4 text-slate-200 max-w-[60ch]">
+              Start with a free 30-minute Checkup by video or phone. Within 48 hours you get one plain page:
             </p>
-
-            {/* CTA */}
-            <div className="mt-6 flex flex-wrap gap-3">
-              <Link
-                href="#claim"
-                className="rounded-lg px-5 py-3 font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 inline-flex items-center gap-2"
-              >
-                Claim Free Assessment <ArrowRight className="h-4 w-4" />
-              </Link>
-
-              <TrackedPhoneLink
-                phone={phone}
-                source={source}
-                className="rounded-lg px-5 py-3 font-semibold bg-white/10 ring-1 ring-white/20 hover:bg-white/20 inline-flex items-center justify-center gap-2"
-              >
-                <Phone className="h-4 w-4" />
-                Call {phone}
+            <ul className="mt-5 space-y-3">
+              {GET.map((g) => (
+                <li key={g} className="flex gap-3 text-sm md:text-base text-slate-200">
+                  <CheckCircle2 className="h-5 w-5 mt-0.5 shrink-0 text-cyan-300" aria-hidden="true" />
+                  <span>{g}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-5 text-slate-300 max-w-[60ch]">The page is yours to keep, whether or not you hire us.</p>
+            <div className="mt-6 flex flex-wrap items-center gap-3">
+              {/* /book redirects to the Google Calendar booking page (next.config.mjs) */}
+              <a href="/book" target="_blank" rel="noopener noreferrer" className={btnMain}>
+                <CalendarClock className="h-4 w-4" aria-hidden="true" /> Pick a time
+              </a>
+              <TrackedPhoneLink phone={phone} source={source} className={btnSoft}>
+                <Phone className="h-4 w-4" aria-hidden="true" /> Call {phoneShown}
               </TrackedPhoneLink>
             </div>
-
-            {/* Quick cards */}
-            <div className="mt-8 grid sm:grid-cols-3 gap-4">
-              {[
-                ["Security Baseline", "EDR/XDR, MFA/SSO, email security"],
-                ["Device Health", "Patch, asset, and MDM hygiene"],
-                ["M365 Review", "Licensing, Teams/SharePoint controls"],
-              ].map(([t, d]) => (
-                <div key={t} className="rounded-2xl border border-white/10 bg-white/[0.06] p-4">
-                  <div className="flex items-center gap-2 font-medium">
-                    <CheckCircle2 className="h-4 w-4 text-cyan-300" />
-                    {t}
-                  </div>
-                  <div className="text-sm text-slate-300 mt-1">{d}</div>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-6 text-sm text-slate-400">
-              Limited to 20 qualified SMBs in the Allentown area. No obligation.
-            </div>
           </div>
 
-          {/* CEO card */}
-          <div className="rounded-2xl overflow-hidden border border-white/10 bg-white/[0.03]">
-            <div className="relative w-full aspect-[16/10]">
-              <Image src="/media/dashboard.jpg" alt="Audit overview" fill className="object-cover" priority />
-            </div>
-
-            <div className="p-5 md:p-6">
-              <div className="flex items-center gap-3">
-                <div className="relative h-12 w-12 overflow-hidden rounded-full border border-white/10">
-                  <Image src="/media/ceo.jpg" alt="CEO" fill className="object-cover" />
-                </div>
-
-                <div className="min-w-0">
-                  <div className="flex items-center gap-2">
-                    <div className="font-semibold truncate">Our founder</div>
-
-                    <span className="inline-flex items-center gap-1 rounded-full border border-white/10 bg-white/5 px-2 py-0.5 text-[11px] text-slate-200">
-                      <BadgeCheck className="h-4 w-4 text-cyan-300" />
-                      CEO
-                    </span>
-                  </div>
-
-                  <div className="text-xs text-slate-300">CEO, {site?.name || "Supreme IT Experts"}</div>
-                </div>
-              </div>
-
-              <p className="mt-3 text-sm text-slate-200">
-                “We stabilize IT quickly and transparently. This assessment shows you the truth fast — and gives a simple
-                plan you can actually follow.”
-              </p>
-
-              <div className="mt-4 flex flex-wrap gap-3">
-                <Link
-                  href="#claim"
-                  className="inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20"
-                >
-                  Start Now <ArrowRight className="h-4 w-4" />
-                </Link>
-
-                <TrackedPhoneLink
-                  phone={phone}
-                  source={source}
-                  className="inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm bg-white/10 ring-1 ring-white/20 hover:bg-white/20"
-                >
-                  <Phone className="h-4 w-4" />
-                  Call {phone}
-                </TrackedPhoneLink>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* CLAIM FORM SECTION */}
-      <section id="claim" className="max-w-6xl mx-auto px-4 pb-20 scroll-mt-28">
-        <div className="rounded-3xl border border-white/10 bg-white/[0.05] p-6 md:p-8">
-          <div className="grid lg:grid-cols-[1.05fr_0.95fr] gap-6 items-start">
+          <div id="claim" className="scroll-mt-28">
             <LeadFormSimple
               source={source}
-              title="Claim your free assessment"
-              sub="Two minutes. No pressure. We reply with clear next steps."
-              cta="Claim"
-              defaultSubject="Free IT Assessment — Allentown Launch Offer"
+              title="Ask for your free Checkup"
+              sub="Tell us a good day and time. We confirm by email or phone within one business day."
+              cta="Request my Checkup"
+              defaultSubject="Free IT + AI Checkup request (Allentown)"
+              messagePlaceholder="Example: We are a 6-person office in Allentown. Email problems, and we miss calls at lunch. Tuesday after 3 works."
             />
+          </div>
+        </div>
+      </section>
 
-            <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-6">
-              <div className="text-xs uppercase tracking-[0.18em] text-cyan-300/80">
-                Pick the fastest way to reach us
-              </div>
-              <h2 className="mt-2 text-xl font-extrabold">WhatsApp, Email, or Call</h2>
-              <p className="mt-2 text-sm text-slate-300">
-                We’ll reply with next steps. No pressure — just clarity.
-              </p>
-
-              <div className="mt-4 flex flex-wrap gap-3">
-                {waHref ? (
-                  <TrackedWhatsAppLink
-                    href={waHref}
-                    source={source}
-                    className="rounded-lg px-4 py-2.5 text-sm font-semibold border border-emerald-300/25 text-emerald-200 bg-emerald-400/10 hover:bg-emerald-400/15 inline-flex items-center gap-2"
-                  >
-                    WhatsApp <FaWhatsapp className="h-4 w-4" />
-                  </TrackedWhatsAppLink>
-                ) : null}
-
-                <TrackedEmailLink
-                  email={email}
-                  source={source}
-                  className="rounded-lg px-4 py-2.5 text-sm font-semibold bg-white/10 ring-1 ring-white/20 hover:bg-white/20 inline-flex items-center gap-2"
-                >
-                  Email <Mail className="h-4 w-4" />
-                </TrackedEmailLink>
-
-                <TrackedPhoneLink
-                  phone={phone}
-                  source={source}
-                  className="rounded-lg px-4 py-2.5 text-sm font-semibold bg-white/10 ring-1 ring-white/20 hover:bg-white/20 inline-flex items-center gap-2"
-                >
-                  Call <Phone className="h-4 w-4" />
-                </TrackedPhoneLink>
-
-                <Link
-                  href="/contact"
-                  className="rounded-lg px-4 py-2.5 text-sm font-semibold bg-white/5 ring-1 ring-white/15 hover:bg-white/10 inline-flex items-center gap-2"
-                >
-                  Contact Page <ArrowRight className="h-4 w-4" />
-                </Link>
-              </div>
-
-              <div className="mt-4 text-xs text-slate-400">
-                Not in Allentown? Use the general{" "}
-                <Link href="/contact" className="underline underline-offset-4 hover:text-slate-200">
-                  Contact page
-                </Link>
-                .
-              </div>
+      {/* LOCAL FACT */}
+      <section className="max-w-6xl mx-auto px-4 py-10">
+        <div className="rounded-2xl border border-cyan-300/20 bg-cyan-400/5 p-6 md:p-8 grid md:grid-cols-[auto_1fr] gap-6 items-center">
+          <div className="text-5xl md:text-6xl font-extrabold text-cyan-300">{share}%</div>
+          <div>
+            <h2 className="text-xl md:text-2xl font-extrabold">of the Allentown businesses we checked can be faked by email</h2>
+            <p className="mt-2 text-slate-300 max-w-3xl">
+              In November 2026 we read the public email records of {ALLENTOWN_DOMAINS} Allentown business websites.{" "}
+              {ALLENTOWN_IMPERSONABLE} of them do not tell other mail servers to stop email that pretends to be them, such as
+              a fake invoice. Checking yours takes about 10 seconds, with no sign-up.
+            </p>
+            <div className="mt-4 flex flex-wrap gap-3">
+              <Link href="/tools/email-security-check?source=lp-allentown" className={btnMain}>
+                Check my business <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link href="/reports/lehigh-valley-email-safety" className={btnSoft}>
+                Read the full report
+              </Link>
             </div>
           </div>
         </div>
       </section>
 
-      {/* What you receive */}
-      <section className="max-w-6xl mx-auto px-4 pb-24">
-        <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-6 md:p-8">
-          <div className="text-xs uppercase tracking-[0.18em] text-cyan-300/80">What you receive</div>
-          <h2 className="text-2xl md:text-3xl font-extrabold mt-1">A short, actionable report</h2>
-
-          <div className="grid md:grid-cols-3 gap-4 mt-5 text-sm">
-            <div className="rounded-xl border border-white/10 bg-white/5 p-4">
-              <div className="font-medium">Findings</div>
-              <p className="text-slate-300 mt-1">Top risks, configuration gaps, and quick wins.</p>
+      {/* WHAT WE FIX, WITH PRICES */}
+      <section className="max-w-6xl mx-auto px-4 py-10">
+        <h2 className="text-2xl md:text-3xl font-extrabold">What we fix, and what it costs</h2>
+        <div className="mt-6 grid md:grid-cols-3 gap-4">
+          {HELP.map(({ Icon, t, d, price, href, cta }) => (
+            <div key={t} className="rounded-2xl border border-white/10 bg-white/5 p-6 flex flex-col">
+              <Icon className="h-6 w-6 text-cyan-300" aria-hidden="true" />
+              <h3 className="mt-3 font-semibold text-slate-100">{t}</h3>
+              <p className="mt-2 text-sm text-slate-300 flex-1">{d}</p>
+              <p className="mt-4 text-sm font-semibold text-slate-100">{price}</p>
+              <Link href={href} className="mt-2 text-sm text-cyan-300 hover:underline">
+                {cta} →
+              </Link>
             </div>
-            <div className="rounded-xl border border-white/10 bg-white/5 p-4">
-              <div className="font-medium">90-day Plan</div>
-              <p className="text-slate-300 mt-1">Prioritized steps with effort and impact.</p>
-            </div>
-            <div className="rounded-xl border border-white/10 bg-white/5 p-4">
-              <div className="font-medium">Budget Snapshot</div>
-              <p className="text-slate-300 mt-1">Licensing hygiene and right-sizing guidance.</p>
-            </div>
-          </div>
-
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Link
-              href="#claim"
-              className="rounded-lg px-5 py-3 font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20"
-            >
-              Claim Free Assessment
-            </Link>
-
-            <TrackedPhoneLink
-              phone={phone}
-              source={source}
-              className="rounded-lg px-5 py-3 font-semibold bg-white/10 ring-1 ring-white/20 hover:bg-white/20 inline-flex items-center gap-2"
-            >
-              <Phone className="h-4 w-4" />
-              Call {phone}
-            </TrackedPhoneLink>
-          </div>
+          ))}
         </div>
+        <p className="mt-5 text-sm text-slate-300">
+          Tax or accounting office? The law asks you to keep a written security plan.{" "}
+          <Link href="/tools/tax-security-plan" className="text-cyan-300 hover:underline">
+            See what yours is missing
+          </Link>{" "}
+          in about three minutes.
+        </p>
+      </section>
+
+      <section className="max-w-6xl mx-auto px-4 py-10">
+        <GoogleReviews />
+      </section>
+
+      {/* FAQ */}
+      <section className="max-w-6xl mx-auto px-4 pt-10 pb-20">
+        <h2 className="text-2xl md:text-3xl font-extrabold">Fair questions</h2>
+        <div className="mt-6 space-y-3">
+          {FAQS.map((f) => (
+            <details key={f.q} className="group rounded-2xl border border-white/10 bg-white/5 p-5">
+              <summary className="cursor-pointer list-none font-semibold text-slate-100 flex items-center justify-between gap-4">
+                {f.q}
+                <span className="text-cyan-300 transition group-open:rotate-45" aria-hidden="true">
+                  +
+                </span>
+              </summary>
+              <p className="mt-3 text-sm text-slate-300">{f.a}</p>
+            </details>
+          ))}
+        </div>
+        <a href="#claim" className={`mt-8 ${btnMain}`}>
+          Ask for the free Checkup
+        </a>
       </section>
     </main>
   );

@@ -37,7 +37,7 @@ export default function ContactClient({ source = "contact-page", mode = "full" }
     "Company:\nUsers:\nMain issue:\nLocation (Allentown/Macungie/Emmaus):";
   const waHref = `https://wa.me/${WA_DIGITS}?text=${encodeURIComponent(WA_MSG)}`;
 
-  const primaryAssessmentHref = site?.assessmentHref || "/lp/allentown#claim";
+  const primaryAssessmentHref = site?.assessmentHref || "/lp/it-ai-checkup#book";
 
 
   return (
@@ -85,7 +85,7 @@ export default function ContactClient({ source = "contact-page", mode = "full" }
             href={primaryAssessmentHref}
             className="rounded-lg px-4 py-2.5 text-sm font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 inline-flex items-center justify-center gap-2"
           >
-            {site?.cta || "Get a Free IT Assessment"} <ArrowRight className="h-4 w-4" />
+            {site?.cta || "Free IT + AI Checkup"} <ArrowRight className="h-4 w-4" />
           </Link>
 
           {!hidePhone ? (
@@ -169,7 +169,7 @@ export default function ContactClient({ source = "contact-page", mode = "full" }
               href={primaryAssessmentHref}
               className="w-full text-center rounded-lg px-4 py-2.5 text-sm font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 inline-flex items-center justify-center gap-2"
             >
-              Free Assessment <ArrowRight className="h-4 w-4" />
+              Free Checkup <ArrowRight className="h-4 w-4" />
             </Link>
 
             <a
@@ -189,7 +189,7 @@ export default function ContactClient({ source = "contact-page", mode = "full" }
         <div className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div>
             <div className="text-sm font-semibold text-slate-100">
-              Quick next step: {site?.cta || "Free IT Assessment"}
+              Quick next step: {site?.cta || "Free IT + AI Checkup"}
             </div>
             <div className="text-xs text-slate-400 mt-1">
               Call <span className="text-slate-200">{phoneRaw}</span> • WhatsApp{" "}
@@ -203,7 +203,7 @@ export default function ContactClient({ source = "contact-page", mode = "full" }
               href={primaryAssessmentHref}
               className="w-full md:w-auto inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 transition"
             >
-              Free Assessment <ArrowRight className="h-4 w-4" />
+              Free Checkup <ArrowRight className="h-4 w-4" />
             </Link>
 
             {!hidePhone ? (

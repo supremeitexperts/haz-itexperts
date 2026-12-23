@@ -144,7 +144,7 @@ export default function OfferPopup() {
       className="fixed inset-0 z-[999] overscroll-contain h-[100dvh]"
       role="dialog"
       aria-modal="true"
-      aria-label="Allentown Launch Offer"
+      aria-label="Free IT + AI Checkup"
     >
       <button aria-label="Close offer" onClick={() => setOpen(false)} className="absolute inset-0 bg-black/70" />
 
@@ -165,31 +165,30 @@ export default function OfferPopup() {
                 <div className="absolute inset-0 opacity-20 bg-[radial-gradient(ellipse_at_center,rgba(34,211,238,0.22),transparent_60%)]" />
                 <div className="relative px-5 pt-6 pb-6 sm:px-6 sm:pt-10 sm:pb-8 md:p-10">
                   <div className="inline-flex items-center gap-2 text-[10px] sm:text-xs uppercase tracking-[0.2em] text-cyan-300/90">
-                    <Sparkles className="h-4 w-4" /> Allentown Launch Offer
+                    <Sparkles className="h-4 w-4" /> Free, 30 minutes, video or phone
                   </div>
 
                   <h3 className="mt-2 text-2xl sm:text-3xl md:text-4xl font-extrabold leading-snug bg-gradient-to-r from-cyan-300 via-white to-fuchsia-400 bg-clip-text text-transparent">
-                    First 20 Customers Get a Free IT Audit
+                    A free IT + AI Checkup for your business
                   </h3>
 
                   <p className="mt-3 text-[13px] sm:text-sm md:text-base text-slate-300">
-                    Full environment checkup for SMBs in Allentown, Macungie, and Emmaus. Endpoint health, identity &amp;
-                    MFA review, Microsoft 365 hardening, email security, and backup/DR readiness.
+                    For small businesses in Allentown and the Lehigh Valley. One short conversation, then a one-page
+                    report within 48 hours that you keep either way.
                   </p>
 
                   <ul className="mt-4 space-y-2 text-[13px] sm:text-sm text-slate-200">
-                    <li>• Helpdesk workflow review</li>
-                    <li>• Patch, EDR/XDR, and device baselines</li>
-                    <li>• Email security and phishing posture</li>
-                    <li>• Budget and 90-day quick wins</li>
+                    <li>• Where you lose time or miss calls</li>
+                    <li>• Your biggest security gaps</li>
+                    <li>• What to fix first, with a fixed price</li>
                   </ul>
 
                   <div className="mt-6 grid gap-3 sm:grid-cols-2">
                     <Link
-  href="/lp/allentown#claim"
+  href="/lp/it-ai-checkup?source=popup#book"
   className="rounded-lg px-5 py-3 text-sm font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 text-center"
 >
-  Claim Free Audit
+  Book the free Checkup
 </Link>
 
                     {!hidePhone ? (

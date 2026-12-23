@@ -52,10 +52,10 @@ const INTENTS = [
   },
   {
     key: "support",
-    test: /(support|helpdesk|issue|ticket|problem|down|outage)/i,
+    test: /(how fast|support|helpdesk|issue|ticket|problem|down|outage)/i,
     respond: () =>
       "Send us the problem by phone or email and we answer by the next business day. Want me to raise a ticket?",
-    suggestions: ["Open a ticket", "Speak to engineer", "SLA details"],
+    suggestions: ["Open a ticket", "Speak to engineer", "How fast do you answer?"],
     next: "lead_confirm_support",
   },
   {

@@ -38,7 +38,7 @@ export async function generateMetadata() {
   const fullTitle = `${titleBase} | Managed IT & Cybersecurity`;
 
   const description =
-    "Meet the leadership and delivery team behind Supreme IT Experts. Senior-led managed IT, helpdesk support, and cybersecurity for SMBs across Allentown, Macungie & Emmaus — clear processes, fast response, and accountability.";
+    "Meet the leadership and delivery team behind Supreme IT Experts. Senior-led managed IT, helpdesk support, and cybersecurity for SMBs across Allentown, Macungie & Emmaus — clear processes, answers by the next business day, and accountability.";
 
   const ogImage = "/og-image.png?v=7";
 
@@ -418,7 +418,7 @@ export default function AboutPage() {
                 {
                   img: "/about/ill-helpdesk.svg",
                   title: "Helpdesk support",
-                  sub: "Fast response + clean escalation.",
+                  sub: "Answered by the next business day.",
                   href: "/services",
                 },
                 {
@@ -550,7 +550,7 @@ export default function AboutPage() {
               <Card className="p-5">
                 <IconRow
                   icon={Timer}
-                  title="Fast response + clear ownership"
+                  title="Clear answers + clear ownership"
                   desc='If it’s broken, we own it end-to-end. No finger-pointing. No “IT black box.”'
                 />
               </Card>
@@ -785,7 +785,7 @@ export default function AboutPage() {
           <section>
             <h2 className="text-2xl font-semibold">Areas we serve</h2>
             <p className="mt-2 text-sm text-slate-300 leading-7 max-w-2xl">
-              Local pages help Google understand coverage and help customers find you faster.
+              Remote support across the Lehigh Valley, with onsite visits planned ahead when a job needs them.
             </p>
 
             <div className="mt-6 grid md:grid-cols-2 lg:grid-cols-4 gap-3">
@@ -815,13 +815,6 @@ export default function AboutPage() {
               />
             </div>
 
-            <div className="mt-4 text-xs text-slate-400 leading-6">
-              Lead capture page:{" "}
-              <Link href="/lp/allentown#claim" className="text-cyan-300 hover:underline">
-                Allentown claim
-              </Link>
-              .
-            </div>
           </section>
         </Reveal>
 
@@ -842,7 +835,7 @@ export default function AboutPage() {
                 href="/contact?type=assessment&source=about-leadership"
                 className="inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 transition"
               >
-                Get a Free IT Assessment <ArrowRight className="h-4 w-4" />
+                Free IT + AI Checkup <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
 
@@ -921,7 +914,7 @@ export default function AboutPage() {
                 href="/contact?type=assessment&source=about-cta"
                 className="inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 transition"
               >
-                Get a Free IT Assessment <ArrowRight className="h-4 w-4" />
+                Free IT + AI Checkup <ArrowRight className="h-4 w-4" />
               </Link>
 
               <Link

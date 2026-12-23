@@ -429,7 +429,7 @@ export default async function BlogPost({ params }) {
                     href="/contact?type=assessment&source=blog-cta"
                     className="rounded-lg px-5 py-3 font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20"
                   >
-                    Free IT Assessment
+                    Free IT + AI Checkup
                   </Link>
                   <Link
                     href="/services"
@@ -529,7 +529,7 @@ export default async function BlogPost({ params }) {
                     className="block text-slate-200 hover:text-cyan-300"
                     href="/contact?type=assessment&source=blog-sidebar"
                   >
-                    → Free IT assessment
+                    → Free IT + AI Checkup
                   </Link>
                 </div>
               </div>

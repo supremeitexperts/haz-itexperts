@@ -168,7 +168,7 @@ export default function Page() {
       "Standard builds across devices with repeatable onboarding",
       "Patch cadence with rings and predictable maintenance windows",
       "Visible compliance posture (encryption, updates, policies)",
-      "Documented lost/stolen workflows with fast response steps",
+      "Documented lost/stolen device steps",
       "Cleaner app catalogs and reduced device drift",
       "Better inventory/lifecycle visibility for refresh planning",
     ],

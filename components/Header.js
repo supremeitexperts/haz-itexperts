@@ -78,26 +78,11 @@ export default function Header({ className = "" }) {
   const brandHref = isUk ? "/uk" : "/";
 
   // Primary CTA
-  // Delaware County + AI pages book the IT + AI Checkup; everything else keeps the IT assessment offer
-  const CHECKUP_PATHS = [
-    "/lp/it-ai-checkup",
-    "/lp/email-security-fix",
-    "/tools/",
-    "/services/ai-workflows",
-    "/locations/broomall-pa",
-    "/locations/havertown-pa",
-    "/locations/springfield-pa",
-    "/locations/media-pa",
-  ];
-  const isCheckup = !isUk && CHECKUP_PATHS.some((p) => (pathname || "").startsWith(p));
-
-  const ctaHref = isUk
-    ? "/uk/contact"
-    : isCheckup
-    ? "/lp/it-ai-checkup?source=header#book"
-    : site?.assessmentHref || "/lp/allentown#claim";
-  const ctaText = isUk ? "Book a Call" : isCheckup ? "Free IT + AI Checkup" : "Free IT Assessment";
-  const ctaShort = isUk ? "Book Call" : isCheckup ? "Free Checkup" : "Free Assessment";
+  // One offer on every US page: the free IT + AI Checkup. The Allentown page has its own form.
+  const isAllentown = (pathname || "").startsWith("/lp/allentown");
+  const ctaHref = isUk ? "/uk/contact" : isAllentown ? "#claim" : "/lp/it-ai-checkup?source=header#book";
+  const ctaText = isUk ? "Book a Call" : "Free IT + AI Checkup";
+  const ctaShort = isUk ? "Book Call" : "Free Checkup";
 
   // Secondary Quote
   const quoteHref = isUk ? "/uk/contact" : "/get-quote";

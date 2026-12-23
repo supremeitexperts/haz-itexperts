@@ -9,7 +9,7 @@ import { site } from "@/lib/siteConfig";
 export const metadata = {
   title: "Allentown Managed IT Support for SMBs",
   description:
-    "Local MSP in Allentown providing helpdesk, device management, cybersecurity & backups, and network monitoring. Fast response. Fixed monthly pricing.",
+    "Local MSP in Allentown providing helpdesk, device management, cybersecurity & backups, and network monitoring. Answers by the next business day. Fixed monthly pricing.",
   robots: { index: false, follow: true },
 };
 
@@ -107,7 +107,7 @@ export default async function Page({ searchParams }) {
       <section style={sec} id="intro">
         <h2 style={h2}>Built for SMBs in Allentown, Macungie & Emmaus</h2>
         <p style={{ marginTop: 0, marginBottom: 0 }}>
-          We keep teams productive and protected in Allentown, Macungie and Emmaus. You get rapid response, clear communication, and an IT environment that just works.
+          We keep teams productive and protected in Allentown, Macungie and Emmaus. You get an answer to every request by the next business day, clear communication, and IT that is looked after.
         </p>
       </section>
 
@@ -136,7 +136,7 @@ export default async function Page({ searchParams }) {
         <ul style={list}>
           <li>Local team • fast, friendly support</li>
           <li>Flat monthly pricing • no surprises</li>
-          <li>Transparent onboarding, SLAs &amp; reporting</li>
+          <li>Transparent onboarding &amp; reporting</li>
           <li>No long-term lock-ins • we earn your trust every month</li>
         </ul>
       </section>

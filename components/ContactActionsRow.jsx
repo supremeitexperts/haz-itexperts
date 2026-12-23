@@ -28,7 +28,7 @@ export default function ContactActionsRow({
     "Company:\nUsers:\nMain issue:\nLocation (Allentown/Macungie/Emmaus):";
   const waHref = `https://wa.me/${WA_DIGITS}?text=${encodeURIComponent(WA_MSG)}`;
 
-  const assessmentHref = site?.assessmentHref || "/lp/allentown#claim";
+  const assessmentHref = site?.assessmentHref || "/lp/it-ai-checkup#book";
 
   return (
     <div
@@ -45,7 +45,7 @@ export default function ContactActionsRow({
             Quick contact
           </div>
           <div className="mt-2 text-lg md:text-xl font-extrabold text-slate-100">
-            {site?.cta || "Get a Free IT Assessment"}
+            {site?.cta || "Free IT + AI Checkup"}
           </div>
           <div className="mt-1 text-sm text-slate-300">
             {hidePhone ? "WhatsApp or email — we’ll point you to the cleanest next step." : "Call, WhatsApp, or email — we’ll point you to the cleanest next step."}
@@ -69,7 +69,7 @@ export default function ContactActionsRow({
             href={assessmentHref}
             className="inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 transition"
           >
-            Free IT Assessment <ArrowRight className="h-4 w-4" />
+            Free IT + AI Checkup <ArrowRight className="h-4 w-4" />
           </Link>
 
           {!hidePhone ? (

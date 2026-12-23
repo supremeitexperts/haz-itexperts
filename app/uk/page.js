@@ -36,7 +36,7 @@ export async function generateMetadata() {
 
   const title = `Managed IT Support & Cybersecurity for UK Businesses | ${brand}`;
   const description =
-    "Remote-first managed IT support and cybersecurity for UK SMEs — clear scope, fast response, security baselines, Microsoft 365 governance, and simple onboarding.";
+    "Remote-first managed IT support and cybersecurity for UK SMEs — clear scope, security baselines, Microsoft 365 governance, and simple onboarding.";
 
   return {
     metadataBase: new URL(baseUrl),
@@ -225,7 +225,7 @@ export default function UKLandingPage() {
       <PageHero
         eyebrow="United Kingdom"
         title="UK Managed IT & Cybersecurity"
-        sub="Remote-first managed IT support and cybersecurity for UK businesses — clear scope, fast response, and a smooth onboarding process."
+        sub="Remote-first managed IT support and cybersecurity for UK businesses — clear scope and a smooth onboarding process."
       />
 
       <section className="max-w-6xl mx-auto px-4 pb-24">
@@ -257,7 +257,7 @@ export default function UKLandingPage() {
 
                 <p className="mt-3 text-slate-300 leading-7 max-w-2xl">
                   If your team is based in the UK (or expanding into the UK), we keep your IT reliable and secure — with
-                  clear scope, fast response, and simple monthly support you can trust.
+                  clear scope and simple monthly support you can trust.
                 </p>
 
                 {/* Trust chips */}
@@ -317,7 +317,7 @@ export default function UKLandingPage() {
 
                     <div className="mt-4 grid grid-cols-2 gap-3">
                       {[
-                        { title: "Response", value: "Fast", sub: "helpdesk + SLAs", ico: <Clock3 className="h-4 w-4" /> },
+                        { title: "Response", value: "Next day", sub: "by the next business day", ico: <Clock3 className="h-4 w-4" /> },
                         { title: "Baseline", value: "Secure", sub: "MFA + hardening", ico: <ShieldCheck className="h-4 w-4" /> },
                         { title: "Visibility", value: "Clear", sub: "reporting", ico: <BadgeCheck className="h-4 w-4" /> },
                         { title: "Delivery", value: "Scoped", sub: "no surprises", ico: <Sparkles className="h-4 w-4" /> },
