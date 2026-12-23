@@ -115,7 +115,7 @@ export default function Page() {
       ],
       cta1: { label: "View all areas", href: "/areas" },
       cta2: {
-        label: "Get a Free IT Assessment",
+        label: "Free IT + AI Checkup",
         href: "/get-quote?source=managed-it-areas",
       },
     },

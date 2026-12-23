@@ -306,7 +306,7 @@ export default function BlogClient({ posts }) {
                 <Link className="text-cyan-300 hover:underline" href="/get-quote">Get a Quote</Link>
                 <Link className="text-cyan-300 hover:underline" href="/gallery">Gallery</Link>
                 <Link className="text-cyan-300 hover:underline" href="/contact">Contact</Link>
-                <Link className="text-cyan-300 hover:underline" href="/lp/allentown#claim">Free IT Assessment</Link>
+                <Link className="text-cyan-300 hover:underline" href="/lp/it-ai-checkup#book">Free IT + AI Checkup</Link>
               </div>
 
               <div className="mt-4">
@@ -314,7 +314,7 @@ export default function BlogClient({ posts }) {
                   href="/contact?type=assessment&source=blog-internal-links"
                   className="inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20"
                 >
-                  Get a Free IT Assessment <ArrowRight className="h-4 w-4" />
+                  Free IT + AI Checkup <ArrowRight className="h-4 w-4" />
                 </Link>
               </div>
             </div>

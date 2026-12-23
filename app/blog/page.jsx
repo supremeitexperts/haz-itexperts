@@ -120,7 +120,7 @@ export default function BlogIndexPage() {
         },
         {
           href: "/contact?type=assessment&source=blog-topics",
-          label: "Book Free IT Assessment",
+          label: "Free IT + AI Checkup",
         },
       ],
     },
@@ -150,7 +150,7 @@ export default function BlogIndexPage() {
     {
       title: "Helpful next steps",
       links: [
-        { href: "/contact?type=assessment&source=blog", label: "Free IT Assessment" },
+        { href: "/contact?type=assessment&source=blog", label: "Free IT + AI Checkup" },
         { href: "/get-quote", label: "Pricing & Quote" },
         { href: "/faqs", label: "FAQs" },
         { href: "/about", label: "About Supreme IT Experts" },
@@ -260,7 +260,7 @@ export default function BlogIndexPage() {
                     href="/contact?type=assessment&source=blog"
                     className="inline-flex items-center justify-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 px-4 py-2 text-sm text-cyan-100 hover:bg-cyan-400/15"
                   >
-                    Free IT Assessment →
+                    Free IT + AI Checkup →
                   </Link>
                   <Link
                     href="/get-quote"
@@ -365,7 +365,7 @@ export default function BlogIndexPage() {
                 href="/contact?type=assessment&source=blog-start-here"
                 className="inline-flex items-center justify-center rounded-xl border border-cyan-400/30 bg-cyan-400/10 px-4 py-2 text-sm text-cyan-100 hover:bg-cyan-400/15"
               >
-                Get a Free IT Assessment →
+                Free IT + AI Checkup →
               </Link>
               <Link
                 href="/get-quote"

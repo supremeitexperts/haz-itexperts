@@ -64,8 +64,8 @@ export default function Footer({ className = "" }) {
   const phoneE164 = cleanTel(phoneRaw);
 
   // ✅ CTA changes per region
-  const ctaHref = isUk ? "/uk/contact" : (site?.assessmentHref || "/lp/allentown#claim");
-  const ctaText = isUk ? "Book a Call" : (site?.cta || "Get a Free IT Assessment");
+  const ctaHref = isUk ? "/uk/contact" : (site?.assessmentHref || "/lp/it-ai-checkup#book");
+  const ctaText = isUk ? "Book a Call" : (site?.cta || "Free IT + AI Checkup");
 
   const tagline = isUk
     ? "UK-focused IT support & cybersecurity — clear deliverables, friendly support, and security-first coverage."

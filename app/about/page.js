@@ -785,7 +785,7 @@ export default function AboutPage() {
           <section>
             <h2 className="text-2xl font-semibold">Areas we serve</h2>
             <p className="mt-2 text-sm text-slate-300 leading-7 max-w-2xl">
-              Local pages help Google understand coverage and help customers find you faster.
+              Remote support across the Lehigh Valley, with onsite visits planned ahead when a job needs them.
             </p>
 
             <div className="mt-6 grid md:grid-cols-2 lg:grid-cols-4 gap-3">
@@ -815,13 +815,6 @@ export default function AboutPage() {
               />
             </div>
 
-            <div className="mt-4 text-xs text-slate-400 leading-6">
-              Lead capture page:{" "}
-              <Link href="/lp/allentown#claim" className="text-cyan-300 hover:underline">
-                Allentown claim
-              </Link>
-              .
-            </div>
           </section>
         </Reveal>
 
@@ -842,7 +835,7 @@ export default function AboutPage() {
                 href="/contact?type=assessment&source=about-leadership"
                 className="inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 transition"
               >
-                Get a Free IT Assessment <ArrowRight className="h-4 w-4" />
+                Free IT + AI Checkup <ArrowRight className="h-4 w-4" />
               </Link>
             </div>
 
@@ -921,7 +914,7 @@ export default function AboutPage() {
                 href="/contact?type=assessment&source=about-cta"
                 className="inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 transition"
               >
-                Get a Free IT Assessment <ArrowRight className="h-4 w-4" />
+                Free IT + AI Checkup <ArrowRight className="h-4 w-4" />
               </Link>
 
               <Link

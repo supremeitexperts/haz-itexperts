@@ -3,7 +3,7 @@ import Link from "next/link";
 import { ArrowRight, Building2, Briefcase, Home, Sparkles, ShieldCheck, ClipboardCheck } from "lucide-react";
 import { site } from "@/lib/siteConfig";
 import { BASE_URL } from "@/lib/seoIds";
-import { SOHO, PERSONAL, SERVICE_TERMS, PLAN_ROUTES } from "@/lib/plans";
+import { SOHO, SUPREMECARE, PERSONAL, SERVICE_TERMS, PLAN_ROUTES } from "@/lib/plans";
 import { Glow, PlainList } from "./_components/PlanParts";
 
 export async function generateMetadata() {
@@ -117,9 +117,9 @@ export default function PlansHubPage() {
           <PlanCard
             icon={Building2}
             kicker="10 or more people"
-            name="SupremeCare"
-            price="From $47"
-            priceNote="per user, per month"
+            name={SUPREMECARE.name}
+            price={`From $${SUPREMECARE.price}`}
+            priceNote={SUPREMECARE.unit}
             lines={[
               "Fully managed IT for a growing office",
               "Helpdesk, monitoring, security and Microsoft 365 looked after",

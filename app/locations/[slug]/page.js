@@ -306,10 +306,10 @@ export default async function LocationPage({ params }) {
   const slug = normalizeSlug(awaitedParams?.slug);
 
   const loc = getLocationBySlug(slug);
-  // Delaware County pages book the IT + AI Checkup; Lehigh Valley pages keep the IT assessment form
+  // Every town page books the free IT + AI Checkup: Lehigh Valley towns on the local page, Delaware County on the general one
   const DELCO_SLUGS = ["broomall-pa", "havertown-pa", "springfield-pa", "media-pa"];
   const bookHref = (src) =>
-    DELCO_SLUGS.includes(loc?.slug) ? `/lp/it-ai-checkup?source=${src}` : `/contact?type=assessment&source=${src}`;
+    DELCO_SLUGS.includes(loc?.slug) ? `/lp/it-ai-checkup?source=${src}` : `/lp/allentown?source=${src}#claim`;
   if (!loc) notFound();
 
   const brand = site?.name || "Supreme IT Experts";
@@ -468,7 +468,7 @@ export default async function LocationPage({ params }) {
             {[
               { icon: BadgeCheck, text: "Business-first support" },
               { icon: Sparkles, text: "Security-first mindset" },
-              { icon: PhoneCall, text: "Fast response times" },
+              { icon: PhoneCall, text: "Remote first, onsite when needed" },
               { icon: MapPin, text: `Serving ${loc.city} + nearby` },
             ].map((b) => (
               <div
@@ -497,9 +497,6 @@ export default async function LocationPage({ params }) {
             <span className="text-slate-100 font-medium">backup/DR planning</span>,{" "}
             <span className="text-slate-100 font-medium">MDM</span> and{" "}
             <span className="text-slate-100 font-medium">IT strategy</span>.{" "}
-            <span className="text-slate-400">
-              (If you searched “IT support near me” in {loc.city}, this page is designed for that intent.)
-            </span>{" "}
             <Link
               href={bookHref(`location-intent-${loc.slug}`)}
               className="underline decoration-dotted underline-offset-2 hover:text-cyan-300"

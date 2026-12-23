@@ -5,7 +5,7 @@ import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import ServicesTabs from "@/components/ServicesTabs";
-import PricingRoi from "@/components/PricingRoi";
+import PlanPrices from "@/components/PlanPrices";
 import JsonLd from "@/components/JsonLd";
 import { site } from "@/lib/siteConfig";
 import { BUSINESS_ID, BASE_URL } from "@/lib/seoIds";
@@ -21,7 +21,6 @@ import {
   Sparkles,
   MapPin,
   ExternalLink,
-  CheckCircle2,
 } from "lucide-react";
 
 // ---- SEO (server-side)
@@ -199,7 +198,7 @@ export default async function ServicesPage() {
       desc: "Practical AI for local businesses — missed calls, follow-ups, reviews and paperwork — set up safely by your IT and security team.",
       bullets: ["AI front desk", "Follow-up automation", "Secure AI rollout"],
       deep: [
-        ["AI Front Desk", "Missed-call text-back, after-hours answering and booking on your own number."],
+        ["AI Front Desk", "After-hours and missed calls answered, with booking, on your own number."],
         ["Follow-ups & Reviews", "Fast lead replies, estimate follow-up, and compliant review requests."],
         ["Secure AI Rollout", "Copilot, Gemini, ChatGPT or Claude with permissions cleanup, policy and training."],
       ],
@@ -389,7 +388,7 @@ export default async function ServicesPage() {
               href="#services-pricing"
               className="text-sm rounded-full px-3 py-1.5 border border-white/10 bg-white/5 hover:bg-white/10"
             >
-              Pricing & ROI
+              Prices
             </Link>
             <Link
               href="#services-faq"
@@ -427,7 +426,7 @@ export default async function ServicesPage() {
           </Link>{" "}
           or request a{" "}
           <Link href="/get-quote" className="text-cyan-300 hover:underline">
-            free IT assessment
+            free IT + AI Checkup
           </Link>
           .
         </p>
@@ -453,7 +452,7 @@ export default async function ServicesPage() {
               href="/get-quote"
               className="inline-flex items-center gap-2 rounded-lg px-4 py-2 text-sm border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20"
             >
-              Free IT Assessment <ArrowRight className="h-4 w-4" />
+              Free IT + AI Checkup <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
 
@@ -505,11 +504,10 @@ export default async function ServicesPage() {
               <div>
                 <div className="text-xs uppercase tracking-[0.18em] text-cyan-300/80">Areas we serve</div>
                 <h2 id="services-areas" className="text-2xl md:text-3xl font-semibold">
-                  Local pages for faster ranking
+                  Allentown and the Lehigh Valley
                 </h2>
                 <p className="mt-2 text-sm text-slate-300 max-w-3xl">
-                  If you searched “managed IT services” or “IT support near me”, open your city page. These pages are
-                  built to match local intent and connect to the right service pages.
+                  Support is remote first, with onsite visits planned ahead when a job needs them. Open your town for details.
                 </p>
               </div>
 
@@ -566,15 +564,6 @@ export default async function ServicesPage() {
               ))}
             </div>
 
-            <div className="mt-6 rounded-xl border border-white/10 bg-black/10 p-4 text-sm text-slate-300">
-              <div className="flex items-start gap-2">
-                <CheckCircle2 className="h-5 w-5 text-cyan-300 mt-0.5" />
-                <p>
-                  Tip: These city pages internally link back to the exact services (Managed IT, Cybersecurity, M365,
-                  MDM, Projects, Strategy) so Google gets a clean topic cluster.
-                </p>
-              </div>
-            </div>
           </div>
         </section>
 
@@ -593,14 +582,14 @@ export default async function ServicesPage() {
 
         <section aria-labelledby="services-pricing" className="mt-14">
           <h2 id="services-pricing" className="text-2xl md:text-3xl font-semibold">
-            Pricing & ROI
+            Prices
           </h2>
           <p className="mt-2 text-sm text-slate-300 max-w-3xl">
-            Estimate cost based on user count and modules — then we confirm after discovery.
+            These are our published starting prices. The full list is on the <Link href="/plans" className="text-cyan-300 hover:underline">plans page</Link>.
           </p>
 
           <Reveal className="mt-6">
-            <PricingRoi />
+            <PlanPrices />
           </Reveal>
         </section>
 

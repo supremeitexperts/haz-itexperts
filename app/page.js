@@ -400,10 +400,10 @@ export default function HomePage() {
 
             <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3">
               <Link
-                href={site?.assessmentHref || "/lp/allentown#claim"}
+                href={site?.assessmentHref || "/lp/it-ai-checkup#book"}
                 className="inline-flex items-center justify-center rounded-xl px-5 py-3 font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 transition text-center"
               >
-                {site?.cta || "Get a Free IT Assessment"}
+                {site?.cta || "Free IT + AI Checkup"}
               </Link>
 
               <Link
@@ -516,10 +516,10 @@ export default function HomePage() {
             More about us <ArrowRight className="h-4 w-4" />
           </Link>
           <Link
-            href={site?.assessmentHref || "/lp/allentown#claim"}
+            href={site?.assessmentHref || "/lp/it-ai-checkup#book"}
             className="inline-flex items-center gap-2 text-sm rounded-lg px-3 py-2 border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 transition"
           >
-            {site?.cta || "Free IT Assessment"} <ArrowRight className="h-4 w-4" />
+            {site?.cta || "Free IT + AI Checkup"} <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
       </Section>
@@ -553,10 +553,10 @@ export default function HomePage() {
             Pricing &amp; Quote <ArrowRight className="h-4 w-4" />
           </Link>
           <Link
-            href={site?.assessmentHref || "/lp/allentown#claim"}
+            href={site?.assessmentHref || "/lp/it-ai-checkup#book"}
             className="inline-flex items-center gap-2 text-sm rounded-lg px-3 py-2 border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 transition"
           >
-            {site?.cta || "Get a Free IT Assessment"} <ArrowRight className="h-4 w-4" />
+            {site?.cta || "Free IT + AI Checkup"} <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
       </Section>
@@ -903,10 +903,10 @@ export default function HomePage() {
 
             <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3">
               <Link
-                href={site?.assessmentHref || "/lp/allentown#claim"}
+                href={site?.assessmentHref || "/lp/it-ai-checkup#book"}
                 className="inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 font-semibold border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 transition"
               >
-                {site?.cta || "Get a Free IT Assessment"} <ArrowRight className="h-4 w-4" />
+                {site?.cta || "Free IT + AI Checkup"} <ArrowRight className="h-4 w-4" />
               </Link>
 
               {!hidePhone ? (
