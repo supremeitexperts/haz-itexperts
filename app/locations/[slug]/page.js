@@ -39,7 +39,7 @@ export async function generateStaticParams() {
 function getQueryPack(slug, city, state) {
   const packs = {
     "allentown-pa": {
-      headline: `Popular searches in ${city}`,
+      headline: `What we help with in ${city}`,
       items: [
         {
           term: `Managed IT services ${city}`,
@@ -77,7 +77,7 @@ function getQueryPack(slug, city, state) {
     },
 
     "macungie-pa": {
-      headline: `Popular searches in ${city}`,
+      headline: `What we help with in ${city}`,
       items: [
         {
           term: `Business IT support near ${city} ${state}`,
@@ -110,7 +110,7 @@ function getQueryPack(slug, city, state) {
     },
 
     "emmaus-pa": {
-      headline: `Popular searches in ${city}`,
+      headline: `What we help with in ${city}`,
       items: [
         {
           term: `Tech support in ${city} ${state}`,
@@ -145,7 +145,7 @@ function getQueryPack(slug, city, state) {
 
   return (
     packs[slug] || {
-      headline: `Popular searches in ${city}`,
+      headline: `What we help with in ${city}`,
       items: [
         {
           term: `Managed IT services ${city}`,
@@ -521,7 +521,7 @@ export default async function LocationPage({ params }) {
               <div>
                 <h2 className="text-xl font-semibold">{pack.headline}</h2>
                 <p className="mt-2 text-sm text-slate-300 max-w-3xl">
-                  These are common “intent” searches we see for {loc.city}. If you’re searching any of these, this page is for you.
+                  What small businesses in {loc.city} usually need help with. Open one to see what is included.
                 </p>
               </div>
 
@@ -638,7 +638,7 @@ export default async function LocationPage({ params }) {
           <div className="rounded-3xl border border-white/10 bg-white/5 p-6 md:p-7">
             <h2 className="text-xl font-semibold">IT services we provide in {loc.city}</h2>
             <p className="text-slate-300 mt-2 max-w-3xl">
-              These map directly to the core services listed on our Services page, with local intent for {loc.city}.
+              Pick what you need now. You can add the rest later.
             </p>
 
             <div className="mt-6 grid sm:grid-cols-2 gap-4">
@@ -666,7 +666,7 @@ export default async function LocationPage({ params }) {
             <div className="rounded-3xl border border-white/10 bg-white/5 p-6 md:p-7">
               <h2 className="text-xl font-semibold">Managed IT, help desk, cybersecurity & more — in {loc.city}</h2>
               <p className="mt-2 text-slate-300 max-w-3xl">
-                Sections below are aligned with real search intent (like “IT support”, “help desk solutions”, “cybersecurity near me”, and “backup planning”).
+                Day-to-day IT support, a help desk, security and backups, explained one by one below.
               </p>
 
               <div className="mt-6 space-y-6">

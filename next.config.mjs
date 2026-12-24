@@ -8,6 +8,8 @@ const nextConfig = {
       { source: "/check", destination: "/tools/email-security-check", permanent: false },
       { source: "/fix", destination: "/lp/email-security-fix?source=short", permanent: false },
       { source: "/wisp", destination: "/tools/tax-security-plan", permanent: false },
+      // January 2027 letter to Massachusetts tax offices
+      { source: "/ma", destination: "/lp/tax-security-ma", permanent: false },
       // Location page retired Oct 2026
       { source: "/locations/newtown-square-pa", destination: "/areas", permanent: false },
       // Self-booking page for the free Checkup (Google Calendar appointment schedule on supremeitexperts@gmail.com)
