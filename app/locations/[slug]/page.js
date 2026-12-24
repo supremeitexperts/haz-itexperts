@@ -666,7 +666,7 @@ export default async function LocationPage({ params }) {
             <div className="rounded-3xl border border-white/10 bg-white/5 p-6 md:p-7">
               <h2 className="text-xl font-semibold">Managed IT, help desk, cybersecurity & more — in {loc.city}</h2>
               <p className="mt-2 text-slate-300 max-w-3xl">
-                Sections below are aligned with real search intent (like “IT support”, “help desk solutions”, “cybersecurity near me”, and “backup planning”).
+                Day-to-day IT support, a help desk, security and backups, explained one by one below.
               </p>
 
               <div className="mt-6 space-y-6">
