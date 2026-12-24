@@ -106,7 +106,10 @@ function openPrintable(gaps) {
   w.print();
 }
 
-export default function TaxPlanCheck() {
+export default function TaxPlanCheck({
+  source = "tax-security-plan",
+  helpHref = "/lp/it-ai-checkup?source=tax-security-plan",
+}) {
   const [answers, setAnswers] = useState({});
   const [done, setDone] = useState(false);
 
@@ -116,7 +119,7 @@ export default function TaxPlanCheck() {
 
   function finish() {
     setDone(true);
-    track("tax_plan_check", { source: "tax-security-plan" });
+    track("tax_plan_check", { source });
   }
 
   return (
@@ -204,7 +207,7 @@ export default function TaxPlanCheck() {
                     Print or save this list
                   </button>
                   <Link
-                    href="/lp/it-ai-checkup?source=tax-security-plan"
+                    href={helpHref}
                     className="text-sm rounded-lg px-4 py-2.5 border border-cyan-300/30 text-cyan-300 bg-cyan-400/10 hover:bg-cyan-400/20 transition"
                   >
                     Go through it with us, free →

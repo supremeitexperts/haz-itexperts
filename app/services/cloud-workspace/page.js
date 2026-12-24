@@ -103,7 +103,7 @@ export default function Page() {
       eyebrow: "Areas we serve",
       title: "Cloud support for Allentown, Macungie & Emmaus",
       desc:
-        "Start with your city page for local intent. These pages connect cloud support with managed IT, cybersecurity, and quick assessment booking.",
+        "Open your town to see how cloud support fits with managed IT and cybersecurity there.",
       items: AREAS.map((x) => ({
         label: x.name,
         href: `/locations/${x.slug}`,
